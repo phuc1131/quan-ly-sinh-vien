@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>437</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Trang Chủ Giảng Viên</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #6A89CC, stop:1 #1E3799);</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="lblWelcome">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>130</y>
+      <width>441</width>
+      <height>100</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Segoe UI</family>
+      <pointsize>14</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: white; text-shadow: 2px 4px rgba(0, 0, 0, 0.5); font-weight: bold;</string>
+    </property>
+    <property name="text">
+     <string>Chào mừng đến trang chủ giảng viên!</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>29</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: #34495E; color: white; font-family: 'Segoe UI'; font-size: 10pt;</string>
+   </property>
+   <widget class="QMenu" name="mnCaNhan">
+    <property name="styleSheet">
+     <string notr="true">background-color: #ECF0F1; color: black; font-weight: bold;</string>
+    </property>
+    <property name="title">
+     <string>Cá nhân</string>
+    </property>
+    <addaction name="mnHSCN"/>
+    <addaction name="mnDangXuat"/>
+    <addaction name="mnThoat"/>
+   </widget>
+   <widget class="QMenu" name="mnND">
+    <property name="styleSheet">
+     <string notr="true">background-color: #ECF0F1; color: black; font-weight: bold;</string>
+    </property>
+    <property name="title">
+     <string>Nhập điểm</string>
+    </property>
+    <addaction name="mnNhapDiem"/>
+   </widget>
+   <widget class="QMenu" name="mnThongK">
+    <property name="styleSheet">
+     <string notr="true">background-color: #ECF0F1; color: black; font-weight: bold;</string>
+    </property>
+    <property name="title">
+     <string>Thống kê</string>
+    </property>
+    <addaction name="mnThongKe"/>
+   </widget>
+   <addaction name="mnCaNhan"/>
+   <addaction name="mnND"/>
+   <addaction name="mnThongK"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="mnHSCN">
+   <property name="text">
+    <string>Hồ sơ cá nhân</string>
+   </property>
+  </action>
+  <action name="mnDangXuat">
+   <property name="text">
+    <string>Đăng xuất</string>
+   </property>
+  </action>
+  <action name="mnThoat">
+   <property name="text">
+    <string>Thoát</string>
+   </property>
+  </action>
+  <action name="mnNhapDiem">
+   <property name="text">
+    <string>Nhập điểm môn học</string>
+   </property>
+  </action>
+  <action name="mnThongKe">
+   <property name="text">
+    <string>Thống kê</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
